@@ -8,3 +8,10 @@
 
 <img src="/map/art_deco.png" width="75%"/>
 
+[◈](https://github.com/DevJupyHUB/my_styles_and_techniques/blob/main/code/patchwork_angeja.ipynb) Inspiration: patchwork & patchwork quilt
+
+<img src="/map/patchwork_angeja.png" width="75%"/>
+
+[◈](https://github.com/DevJupyHUB/my_styles_and_techniques/blob/main/code/patchwork_tavira.ipynb) Inspiration: patchwork & patchwork quilt
+
+<img src="/map/patchwork_tavira.png" width="75%"/>
